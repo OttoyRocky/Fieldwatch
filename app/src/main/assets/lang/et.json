@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "eile",
     "device.aircraft.first": "Esimene kord viimase 14 päeva jooksul.",
     "device.aircraft.open": "Varasemad möödumised",
-    "device.aircraft.live": "Praegu nimekirjas"
+    "device.aircraft.live": "Praegu nimekirjas",
+    "gatt.connect.button": "Ühenda (ainult lab)",
+    "gatt.disconnect.button": "Katkesta",
+    "gatt.confirm.title": "Ühendada selle seadmega?",
+    "gatt.confirm.body": "See avab päris Bluetooth-ühenduse ja saadab andmeid. Kasuta ainult omal või lubatud test-seadmel. Seade võib ühendust märgata.",
+    "gatt.confirm.go": "Ühenda",
+    "gatt.confirm.cancel": "Loobu",
+    "gatt.connecting": "Ühendamine…",
+    "gatt.failed.nopermission": "Fieldwatchil puudub Bluetooth connect luba.",
+    "gatt.failed.not.found": "Seadet ei leitud. Bluetooth võib olla välja lülitatud.",
+    "gatt.failed.connect": "Seade ei nõustunud ühendusega.",
+    "gatt.failed.services": "Ühendatud, kuid teenuste lugemine ebaõnnestus.",
+    "gatt.failed.timeout": "Vastust pole 15 sekundi pärast.",
+    "gatt.device.info.title": "Seadme teave",
+    "gatt.services.title": "Teenused",
+    "gatt.no.device.info": "Device Information teenust ei leitud või loetavat välja pole.",
+    "gatt.service.count": "{count} omadust"
   }
 }

@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "eilen",
     "device.aircraft.first": "Ensimmäinen kerta viimeisten 14 päivän aikana.",
     "device.aircraft.open": "Aiemmat ohitukset",
-    "device.aircraft.live": "Listalla nyt"
+    "device.aircraft.live": "Listalla nyt",
+    "gatt.connect.button": "Yhdistä (vain labra)",
+    "gatt.disconnect.button": "Katkaise yhteys",
+    "gatt.confirm.title": "Yhdistetäänkö tähän laitteeseen?",
+    "gatt.confirm.body": "Tämä avaa oikean Bluetooth-yhteyden ja lähettää dataa. Käytä vain omaan tai valtuutettuun testilaitteeseen. Laite saattaa huomata yhteyden.",
+    "gatt.confirm.go": "Yhdistä",
+    "gatt.confirm.cancel": "Peruuta",
+    "gatt.connecting": "Yhdistetään…",
+    "gatt.failed.nopermission": "Fieldwatchilla ei ole Bluetooth connect -oikeutta.",
+    "gatt.failed.not.found": "Laitetta ei löytynyt. Bluetooth voi olla pois päältä.",
+    "gatt.failed.connect": "Laite ei hyväksynyt yhteyttä.",
+    "gatt.failed.services": "Yhdistetty, mutta palveluiden luku epäonnistui.",
+    "gatt.failed.timeout": "Ei vastausta 15 sekunnin jälkeen.",
+    "gatt.device.info.title": "Laitetiedot",
+    "gatt.services.title": "Palvelut",
+    "gatt.no.device.info": "Device Information -palvelua tai luettavaa kenttää ei löytynyt.",
+    "gatt.service.count": "{count} ominaisuutta"
   }
 }

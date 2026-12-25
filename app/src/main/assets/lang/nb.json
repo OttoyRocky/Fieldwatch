@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "i går",
     "device.aircraft.first": "Første gang de siste 14 dagene.",
     "device.aircraft.open": "Tidligere passeringer",
-    "device.aircraft.live": "På listen nå"
+    "device.aircraft.live": "På listen nå",
+    "gatt.connect.button": "Koble til (kun lab.)",
+    "gatt.disconnect.button": "Koble fra",
+    "gatt.confirm.title": "Koble til denne enheten?",
+    "gatt.confirm.body": "Dette åpner en ekte Bluetooth-tilkobling og sender data. Bruk kun på eget eller godkjent testutstyr. Enheten kan merke tilkoblingen.",
+    "gatt.confirm.go": "Koble til",
+    "gatt.confirm.cancel": "Avbryt",
+    "gatt.connecting": "Kobler til…",
+    "gatt.failed.nopermission": "Fieldwatch har ikke Bluetooth connect-tillatelse.",
+    "gatt.failed.not.found": "Fant ikke enheten. Bluetooth kan være av.",
+    "gatt.failed.connect": "Enheten godtok ikke tilkoblingen.",
+    "gatt.failed.services": "Tilkoblet, men lesing av tjenester mislyktes.",
+    "gatt.failed.timeout": "Ingen svar etter 15 sekunder.",
+    "gatt.device.info.title": "Enhetsinformasjon",
+    "gatt.services.title": "Tjenester",
+    "gatt.no.device.info": "Ingen Device Information-tjeneste, eller lesbart felt.",
+    "gatt.service.count": "{count} egenskaper"
   }
 }

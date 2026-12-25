@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "ieri",
     "device.aircraft.first": "Prima dată în ultimele 14 zile.",
     "device.aircraft.open": "Treceri anterioare",
-    "device.aircraft.live": "Acum în listă"
+    "device.aircraft.live": "Acum în listă",
+    "gatt.connect.button": "Conectare (doar lab.)",
+    "gatt.disconnect.button": "Deconectare",
+    "gatt.confirm.title": "Conectare la acest dispozitiv?",
+    "gatt.confirm.body": "Aceasta deschide o conexiune Bluetooth reală și transmite date. Folosiți doar pe echipament propriu sau autorizat pentru testare. Dispozitivul poate observa conexiunea.",
+    "gatt.confirm.go": "Conectare",
+    "gatt.confirm.cancel": "Anulare",
+    "gatt.connecting": "Se conectează…",
+    "gatt.failed.nopermission": "Fieldwatch nu are permisiunea Bluetooth connect.",
+    "gatt.failed.not.found": "Dispozitivul nu a fost găsit. Bluetooth poate fi oprit.",
+    "gatt.failed.connect": "Dispozitivul nu a acceptat conexiunea.",
+    "gatt.failed.services": "Conectat, dar citirea serviciilor a eșuat.",
+    "gatt.failed.timeout": "Niciun răspuns după 15 secunde.",
+    "gatt.device.info.title": "Informații dispozitiv",
+    "gatt.services.title": "Servicii",
+    "gatt.no.device.info": "Niciun serviciu Device Information, nici câmp lizibil.",
+    "gatt.service.count": "{count} caracteristici"
   }
 }

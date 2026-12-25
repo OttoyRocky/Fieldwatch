@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "wczoraj",
     "device.aircraft.first": "Pierwszy raz przez ostatnie 14 dni.",
     "device.aircraft.open": "Wcześniejsze przeloty",
-    "device.aircraft.live": "Teraz na liście"
+    "device.aircraft.live": "Teraz na liście",
+    "gatt.connect.button": "Połącz (tylko lab.)",
+    "gatt.disconnect.button": "Rozłącz",
+    "gatt.confirm.title": "Połączyć z tym urządzeniem?",
+    "gatt.confirm.body": "To otwiera prawdziwe połączenie Bluetooth i wysyła dane. Używaj tylko na własnym lub autoryzowanym sprzęcie testowym. Urządzenie może zauważyć połączenie.",
+    "gatt.confirm.go": "Połącz",
+    "gatt.confirm.cancel": "Anuluj",
+    "gatt.connecting": "Łączenie…",
+    "gatt.failed.nopermission": "Fieldwatch nie ma uprawnienia Bluetooth connect.",
+    "gatt.failed.not.found": "Nie znaleziono urządzenia. Bluetooth może być wyłączony.",
+    "gatt.failed.connect": "Urządzenie nie zaakceptowało połączenia.",
+    "gatt.failed.services": "Połączono, ale odczyt usług się nie powiódł.",
+    "gatt.failed.timeout": "Brak odpowiedzi po 15 sekundach.",
+    "gatt.device.info.title": "Informacje o urządzeniu",
+    "gatt.services.title": "Usługi",
+    "gatt.no.device.info": "Brak usługi Device Information lub czytelnego pola.",
+    "gatt.service.count": "{count} cech"
   }
 }

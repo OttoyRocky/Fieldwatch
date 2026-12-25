@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "vakar",
     "device.aircraft.first": "Pirmas kartas per pastarąsias 14 dienų.",
     "device.aircraft.open": "Ankstesni praskridimai",
-    "device.aircraft.live": "Sąraše dabar"
+    "device.aircraft.live": "Sąraše dabar",
+    "gatt.connect.button": "Prisijungti (tik lab.)",
+    "gatt.disconnect.button": "Atsijungti",
+    "gatt.confirm.title": "Prisijungti prie šio įrenginio?",
+    "gatt.confirm.body": "Tai atveria tikrą „Bluetooth“ ryšį ir siunčia duomenis. Naudokite tik su savo ar leidžiamu testuoti įrenginiu. Įrenginys gali pastebėti ryšį.",
+    "gatt.confirm.go": "Prisijungti",
+    "gatt.confirm.cancel": "Atšaukti",
+    "gatt.connecting": "Jungiamasi…",
+    "gatt.failed.nopermission": "„Fieldwatch“ neturi „Bluetooth connect“ leidimo.",
+    "gatt.failed.not.found": "Įrenginys nerastas. „Bluetooth“ gali būti išjungtas.",
+    "gatt.failed.connect": "Įrenginys nepriėmė ryšio.",
+    "gatt.failed.services": "Prisijungta, bet paslaugų nuskaityti nepavyko.",
+    "gatt.failed.timeout": "Jokio atsakymo po 15 sekundžių.",
+    "gatt.device.info.title": "Įrenginio informacija",
+    "gatt.services.title": "Paslaugos",
+    "gatt.no.device.info": "Nėra „Device Information“ paslaugos ar nuskaitomo lauko.",
+    "gatt.service.count": "{count} savybės"
   }
 }

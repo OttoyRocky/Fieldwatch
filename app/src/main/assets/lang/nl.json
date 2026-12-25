@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "gisteren",
     "device.aircraft.first": "Eerste keer in de laatste 14 dagen.",
     "device.aircraft.open": "Eerdere passages",
-    "device.aircraft.live": "Nu op de lijst"
+    "device.aircraft.live": "Nu op de lijst",
+    "gatt.connect.button": "Verbind (alleen lab)",
+    "gatt.disconnect.button": "Verbreken",
+    "gatt.confirm.title": "Verbinden met dit apparaat?",
+    "gatt.confirm.body": "Dit opent een echte Bluetooth-verbinding en zendt uit. Gebruik dit alleen op eigen of toegestane testapparatuur. Het apparaat kan de verbinding merken.",
+    "gatt.confirm.go": "Verbind",
+    "gatt.confirm.cancel": "Annuleren",
+    "gatt.connecting": "Verbinden…",
+    "gatt.failed.nopermission": "Fieldwatch heeft geen Bluetooth connect-rechten.",
+    "gatt.failed.not.found": "Apparaat niet gevonden. Bluetooth staat mogelijk uit.",
+    "gatt.failed.connect": "Apparaat accepteerde de verbinding niet.",
+    "gatt.failed.services": "Verbonden, maar lezen van diensten mislukt.",
+    "gatt.failed.timeout": "Geen reactie na 15 seconden.",
+    "gatt.device.info.title": "Apparaatinformatie",
+    "gatt.services.title": "Diensten",
+    "gatt.no.device.info": "Geen Device Information-dienst of leesbaar veld.",
+    "gatt.service.count": "{count} kenmerken"
   }
 }

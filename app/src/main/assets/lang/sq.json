@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "dje",
     "device.aircraft.first": "Hera e parë në 14 ditët e fundit.",
     "device.aircraft.open": "Kalime të mëparshme",
-    "device.aircraft.live": "Në listë tani"
+    "device.aircraft.live": "Në listë tani",
+    "gatt.connect.button": "Lidhu (vetëm lab)",
+    "gatt.disconnect.button": "Shkëput",
+    "gatt.confirm.title": "Lidhu me këtë pajisje?",
+    "gatt.confirm.body": "Kjo hap një lidhje reale Bluetooth dhe transmeton. Përdoreni vetëm në pajisje tuajat ose të autorizuara për testim. Pajisja mund ta vërejë lidhjen.",
+    "gatt.confirm.go": "Lidhu",
+    "gatt.confirm.cancel": "Anulo",
+    "gatt.connecting": "Duke u lidhur…",
+    "gatt.failed.nopermission": "Fieldwatch nuk ka lejen Bluetooth connect.",
+    "gatt.failed.not.found": "Nuk u gjet pajisja. Bluetooth mund të jetë i fikur.",
+    "gatt.failed.connect": "Pajisja nuk e pranoi lidhjen.",
+    "gatt.failed.services": "U lidh, por leximi i shërbimeve dështoi.",
+    "gatt.failed.timeout": "Asnjë përgjigje pas 15 sekondash.",
+    "gatt.device.info.title": "Informacion pajisjeje",
+    "gatt.services.title": "Shërbimet",
+    "gatt.no.device.info": "Nuk ka shërbim Informacioni, ose asnjë fushë e lexueshme.",
+    "gatt.service.count": "{count} karakteristika"
   }
 }
