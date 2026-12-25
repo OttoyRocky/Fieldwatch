@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Verbind",
     "gatt.confirm.cancel": "Annuleren",
     "gatt.connecting": "Verbinden…",
-    "gatt.failed.nopermission": "Fieldwatch heeft geen Bluetooth connect-rechten.",
+    "gatt.failed.no.permission": "Fieldwatch heeft geen Bluetooth connect-rechten.",
     "gatt.failed.not.found": "Apparaat niet gevonden. Bluetooth staat mogelijk uit.",
     "gatt.failed.connect": "Apparaat accepteerde de verbinding niet.",
     "gatt.failed.services": "Verbonden, maar lezen van diensten mislukt.",

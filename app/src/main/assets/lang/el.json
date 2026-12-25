@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Σύνδεση",
     "gatt.confirm.cancel": "Άκυρο",
     "gatt.connecting": "Σύνδεση…",
-    "gatt.failed.nopermission": "Το Fieldwatch δεν έχει άδεια Bluetooth connect.",
+    "gatt.failed.no.permission": "Το Fieldwatch δεν έχει άδεια Bluetooth connect.",
     "gatt.failed.not.found": "Η συσκευή δεν βρέθηκε. Το Bluetooth μπορεί να είναι απενεργοποιημένο.",
     "gatt.failed.connect": "Η συσκευή δεν αποδέχθηκε τη σύνδεση.",
     "gatt.failed.services": "Συνδέθηκε, αλλά η ανάγνωση υπηρεσιών απέτυχε.",

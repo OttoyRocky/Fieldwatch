@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Tengjast",
     "gatt.confirm.cancel": "Hætta við",
     "gatt.connecting": "Tengist…",
-    "gatt.failed.nopermission": "Fieldwatch hefur ekki Bluetooth connect heimild.",
+    "gatt.failed.no.permission": "Fieldwatch hefur ekki Bluetooth connect heimild.",
     "gatt.failed.not.found": "Tækið fannst ekki. Bluetooth gæti verið slökkt.",
     "gatt.failed.connect": "Tækið samþykkti ekki tenginguna.",
     "gatt.failed.services": "Tengt, en lestur þjónustu mistókst.",

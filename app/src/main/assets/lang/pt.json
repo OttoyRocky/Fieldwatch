@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Ligar",
     "gatt.confirm.cancel": "Cancelar",
     "gatt.connecting": "A ligar…",
-    "gatt.failed.nopermission": "O Fieldwatch não tem a permissão Bluetooth connect.",
+    "gatt.failed.no.permission": "O Fieldwatch não tem a permissão Bluetooth connect.",
     "gatt.failed.not.found": "Dispositivo não encontrado. O Bluetooth pode estar desligado.",
     "gatt.failed.connect": "O dispositivo não aceitou a ligação.",
     "gatt.failed.services": "Ligado, mas a leitura dos serviços falhou.",

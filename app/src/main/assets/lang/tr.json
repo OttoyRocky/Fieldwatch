@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Bağlan",
     "gatt.confirm.cancel": "İptal",
     "gatt.connecting": "Bağlanıyor…",
-    "gatt.failed.nopermission": "Fieldwatch'ın Bluetooth connect izni yok.",
+    "gatt.failed.no.permission": "Fieldwatch'ın Bluetooth connect izni yok.",
     "gatt.failed.not.found": "Cihaz bulunamadı. Bluetooth kapalı olabilir.",
     "gatt.failed.connect": "Cihaz bağlantıyı kabul etmedi.",
     "gatt.failed.services": "Bağlandı, ancak hizmetleri okuma başarısız oldu.",

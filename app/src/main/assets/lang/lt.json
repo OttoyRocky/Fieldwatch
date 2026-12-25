@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Prisijungti",
     "gatt.confirm.cancel": "Atšaukti",
     "gatt.connecting": "Jungiamasi…",
-    "gatt.failed.nopermission": "„Fieldwatch“ neturi „Bluetooth connect“ leidimo.",
+    "gatt.failed.no.permission": "„Fieldwatch“ neturi „Bluetooth connect“ leidimo.",
     "gatt.failed.not.found": "Įrenginys nerastas. „Bluetooth“ gali būti išjungtas.",
     "gatt.failed.connect": "Įrenginys nepriėmė ryšio.",
     "gatt.failed.services": "Prisijungta, bet paslaugų nuskaityti nepavyko.",

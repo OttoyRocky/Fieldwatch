@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Pripojiť",
     "gatt.confirm.cancel": "Zrušiť",
     "gatt.connecting": "Pripája sa…",
-    "gatt.failed.nopermission": "Fieldwatch nemá oprávnenie Bluetooth connect.",
+    "gatt.failed.no.permission": "Fieldwatch nemá oprávnenie Bluetooth connect.",
     "gatt.failed.not.found": "Zariadenie sa nenašlo. Bluetooth môže byť vypnutý.",
     "gatt.failed.connect": "Zariadenie neprijalo pripojenie.",
     "gatt.failed.services": "Pripojené, ale čítanie služieb zlyhalo.",

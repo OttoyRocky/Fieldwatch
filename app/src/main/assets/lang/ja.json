@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "接続",
     "gatt.confirm.cancel": "キャンセル",
     "gatt.connecting": "接続中…",
-    "gatt.failed.nopermission": "FieldwatchにBluetooth connectの権限がありません。",
+    "gatt.failed.no.permission": "FieldwatchにBluetooth connectの権限がありません。",
     "gatt.failed.not.found": "デバイスが見つかりません。Bluetoothがオフかもしれません。",
     "gatt.failed.connect": "デバイスが接続を受け入れませんでした。",
     "gatt.failed.services": "接続しましたが、サービスの読み取りに失敗しました。",

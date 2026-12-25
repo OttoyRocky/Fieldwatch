@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Conectare",
     "gatt.confirm.cancel": "Anulare",
     "gatt.connecting": "Se conectează…",
-    "gatt.failed.nopermission": "Fieldwatch nu are permisiunea Bluetooth connect.",
+    "gatt.failed.no.permission": "Fieldwatch nu are permisiunea Bluetooth connect.",
     "gatt.failed.not.found": "Dispozitivul nu a fost găsit. Bluetooth poate fi oprit.",
     "gatt.failed.connect": "Dispozitivul nu a acceptat conexiunea.",
     "gatt.failed.services": "Conectat, dar citirea serviciilor a eșuat.",

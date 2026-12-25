@@ -1399,7 +1399,7 @@ private fun LabGattSection(device: Sighting, vm: FieldwatchViewModel) {
 }
 
 private fun gattFailureText(failure: GattFailure?): String = when (failure) {
-    GattFailure.NO_PERMISSION -> LanguageText.text("gatt.failed.nopermission")
+    GattFailure.NO_PERMISSION -> LanguageText.text("gatt.failed.no.permission")
     GattFailure.NOT_FOUND -> LanguageText.text("gatt.failed.not.found")
     GattFailure.CONNECT_FAILED -> LanguageText.text("gatt.failed.connect")
     GattFailure.SERVICES_FAILED -> LanguageText.text("gatt.failed.services")

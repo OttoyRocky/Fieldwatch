@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Poveži",
     "gatt.confirm.cancel": "Odustani",
     "gatt.connecting": "Povezivanje…",
-    "gatt.failed.nopermission": "Fieldwatch nema dozvolu Bluetooth connect.",
+    "gatt.failed.no.permission": "Fieldwatch nema dozvolu Bluetooth connect.",
     "gatt.failed.not.found": "Uređaj nije pronađen. Bluetooth je možda isključen.",
     "gatt.failed.connect": "Uređaj nije prihvatio vezu.",
     "gatt.failed.services": "Povezano, ali čitanje usluga nije uspjelo.",

@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Ühenda",
     "gatt.confirm.cancel": "Loobu",
     "gatt.connecting": "Ühendamine…",
-    "gatt.failed.nopermission": "Fieldwatchil puudub Bluetooth connect luba.",
+    "gatt.failed.no.permission": "Fieldwatchil puudub Bluetooth connect luba.",
     "gatt.failed.not.found": "Seadet ei leitud. Bluetooth võib olla välja lülitatud.",
     "gatt.failed.connect": "Seade ei nõustunud ühendusega.",
     "gatt.failed.services": "Ühendatud, kuid teenuste lugemine ebaõnnestus.",

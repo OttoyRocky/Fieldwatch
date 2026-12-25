@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Csatlakozás",
     "gatt.confirm.cancel": "Mégse",
     "gatt.connecting": "Csatlakozás…",
-    "gatt.failed.nopermission": "A Fieldwatch nem rendelkezik Bluetooth connect jogosultsággal.",
+    "gatt.failed.no.permission": "A Fieldwatch nem rendelkezik Bluetooth connect jogosultsággal.",
     "gatt.failed.not.found": "Az eszköz nem található. Lehet, hogy a Bluetooth ki van kapcsolva.",
     "gatt.failed.connect": "Az eszköz nem fogadta el a kapcsolatot.",
     "gatt.failed.services": "Csatlakozva, de a szolgáltatások olvasása sikertelen.",

@@ -1185,7 +1185,7 @@ internal object LanguageAddedIn {
         put("gatt.confirm.go", "1.2.8")
         put("gatt.confirm.cancel", "1.2.8")
         put("gatt.connecting", "1.2.8")
-        put("gatt.failed.nopermission", "1.2.8")
+        put("gatt.failed.no.permission", "1.2.8")
         put("gatt.failed.not.found", "1.2.8")
         put("gatt.failed.connect", "1.2.8")
         put("gatt.failed.services", "1.2.8")

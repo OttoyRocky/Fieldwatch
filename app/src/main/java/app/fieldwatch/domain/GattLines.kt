@@ -22,7 +22,7 @@ internal object GattLines {
         line("gatt.confirm.cancel", "Cancel", LanguageSlot.CONTROL),
         line("gatt.connecting", "Connecting…", LanguageSlot.BODY),
         line(
-            "gatt.failed.nopermission",
+            "gatt.failed.no.permission",
             "Fieldwatch does not have the Bluetooth connect permission.",
             LanguageSlot.BODY,
         ),

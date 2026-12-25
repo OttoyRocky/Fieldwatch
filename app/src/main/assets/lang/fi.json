@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Yhdistä",
     "gatt.confirm.cancel": "Peruuta",
     "gatt.connecting": "Yhdistetään…",
-    "gatt.failed.nopermission": "Fieldwatchilla ei ole Bluetooth connect -oikeutta.",
+    "gatt.failed.no.permission": "Fieldwatchilla ei ole Bluetooth connect -oikeutta.",
     "gatt.failed.not.found": "Laitetta ei löytynyt. Bluetooth voi olla pois päältä.",
     "gatt.failed.connect": "Laite ei hyväksynyt yhteyttä.",
     "gatt.failed.services": "Yhdistetty, mutta palveluiden luku epäonnistui.",

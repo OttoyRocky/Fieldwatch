@@ -2244,7 +2244,7 @@
     "gatt.confirm.go": "Savienot",
     "gatt.confirm.cancel": "Atcelt",
     "gatt.connecting": "Savienojas…",
-    "gatt.failed.nopermission": "Fieldwatch nav Bluetooth connect atļaujas.",
+    "gatt.failed.no.permission": "Fieldwatch nav Bluetooth connect atļaujas.",
     "gatt.failed.not.found": "Ierīce nav atrasta. Iespējams, Bluetooth ir izslēgts.",
     "gatt.failed.connect": "Ierīce nepieņēma savienojumu.",
     "gatt.failed.services": "Savienots, bet pakalpojumu nolasīšana neizdevās.",
