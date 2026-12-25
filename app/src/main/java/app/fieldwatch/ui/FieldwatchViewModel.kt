@@ -1080,7 +1080,26 @@ class FieldwatchViewModel(application: Application) : AndroidViewModel(applicati
         locationEpoch.value = locationEpoch.value + 1
     }
 
+    // --- Lab GATT connection (Device Detail, BLE only). Explicit, one device at a time,
+    // off by default: see GattReader for what it reads and why.
+    private val gattReader by lazy { app.fieldwatch.radio.GattReader(app) }
+    private val _gattResult = MutableStateFlow<app.fieldwatch.domain.GattResult?>(null)
+    val gattResult: StateFlow<app.fieldwatch.domain.GattResult?> = _gattResult.asStateFlow()
+
+    /** Starts (or restarts) a lab GATT connection to this device's MAC. BLE only. */
+    fun connectLab(device: Sighting) {
+        if (device.kind != app.fieldwatch.domain.RadioKind.BLE) return
+        gattReader.connect(device.mac, device.key) { result -> _gattResult.value = result }
+    }
+
+    /** Ends the current lab connection, if any, and clears its result. */
+    fun disconnectLab() {
+        gattReader.cancel()
+        _gattResult.value = null
+    }
+
     override fun onCleared() {
+        gattReader.cancel()
         runCatching { app.unregisterReceiver(locationReceiver) }
         super.onCleared()
     }
