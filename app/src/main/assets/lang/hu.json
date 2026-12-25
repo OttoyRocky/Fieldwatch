@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "tegnap",
     "device.aircraft.first": "Először az elmúlt 14 napban.",
     "device.aircraft.open": "Korábbi elrepülések",
-    "device.aircraft.live": "Most a listán"
+    "device.aircraft.live": "Most a listán",
+    "gatt.connect.button": "Csatlakozás (csak labor)",
+    "gatt.disconnect.button": "Leválasztás",
+    "gatt.confirm.title": "Csatlakozás ehhez az eszközhöz?",
+    "gatt.confirm.body": "Ez valódi Bluetooth-kapcsolatot nyit és adatot küld. Csak saját vagy engedélyezett tesztelésre szolgáló eszközön használja. Az eszköz észlelheti a kapcsolatot.",
+    "gatt.confirm.go": "Csatlakozás",
+    "gatt.confirm.cancel": "Mégse",
+    "gatt.connecting": "Csatlakozás…",
+    "gatt.failed.no.permission": "A Fieldwatch nem rendelkezik Bluetooth connect jogosultsággal.",
+    "gatt.failed.not.found": "Az eszköz nem található. Lehet, hogy a Bluetooth ki van kapcsolva.",
+    "gatt.failed.connect": "Az eszköz nem fogadta el a kapcsolatot.",
+    "gatt.failed.services": "Csatlakozva, de a szolgáltatások olvasása sikertelen.",
+    "gatt.failed.timeout": "Nincs válasz 15 másodperc után.",
+    "gatt.device.info.title": "Eszközadatok",
+    "gatt.services.title": "Szolgáltatások",
+    "gatt.no.device.info": "Nincs Device Information szolgáltatás, vagy olvasható mező.",
+    "gatt.service.count": "{count} jellemző"
   }
 }

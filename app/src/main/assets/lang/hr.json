@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "jučer",
     "device.aircraft.first": "Prvi put u zadnjih 14 dana.",
     "device.aircraft.open": "Raniji preleti",
-    "device.aircraft.live": "Sada na popisu"
+    "device.aircraft.live": "Sada na popisu",
+    "gatt.connect.button": "Poveži (samo lab.)",
+    "gatt.disconnect.button": "Prekini vezu",
+    "gatt.confirm.title": "Povezati se s ovim uređajem?",
+    "gatt.confirm.body": "Ovo otvara stvarnu Bluetooth vezu i odašilje. Koristite samo na vlastitoj ili ovlaštenoj opremi. Uređaj može primijetiti vezu.",
+    "gatt.confirm.go": "Poveži",
+    "gatt.confirm.cancel": "Odustani",
+    "gatt.connecting": "Povezivanje…",
+    "gatt.failed.no.permission": "Fieldwatch nema dozvolu Bluetooth connect.",
+    "gatt.failed.not.found": "Uređaj nije pronađen. Bluetooth je možda isključen.",
+    "gatt.failed.connect": "Uređaj nije prihvatio vezu.",
+    "gatt.failed.services": "Povezano, ali čitanje usluga nije uspjelo.",
+    "gatt.failed.timeout": "Nema odgovora nakon 15 sekundi.",
+    "gatt.device.info.title": "Podaci o uređaju",
+    "gatt.services.title": "Usluge",
+    "gatt.no.device.info": "Nema usluge Device Information, ili nema čitljivog polja.",
+    "gatt.service.count": "{count} značajki"
   }
 }

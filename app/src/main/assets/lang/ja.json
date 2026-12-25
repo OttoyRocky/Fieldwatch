@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "昨日",
     "device.aircraft.first": "過去14日間で初めてです。",
     "device.aircraft.open": "以前の通過",
-    "device.aircraft.live": "今リスト上"
+    "device.aircraft.live": "今リスト上",
+    "gatt.connect.button": "接続（ラボ専用）",
+    "gatt.disconnect.button": "切断",
+    "gatt.confirm.title": "このデバイスに接続しますか？",
+    "gatt.confirm.body": "これにより実際のBluetooth接続が開始され、送信が行われます。自分の所有物か、テストを許可された機器のみで使用してください。デバイスが接続に気づくことがあります。",
+    "gatt.confirm.go": "接続",
+    "gatt.confirm.cancel": "キャンセル",
+    "gatt.connecting": "接続中…",
+    "gatt.failed.no.permission": "FieldwatchにBluetooth connectの権限がありません。",
+    "gatt.failed.not.found": "デバイスが見つかりません。Bluetoothがオフかもしれません。",
+    "gatt.failed.connect": "デバイスが接続を受け入れませんでした。",
+    "gatt.failed.services": "接続しましたが、サービスの読み取りに失敗しました。",
+    "gatt.failed.timeout": "15秒後も応答がありません。",
+    "gatt.device.info.title": "デバイス情報",
+    "gatt.services.title": "サービス",
+    "gatt.no.device.info": "Device Information サービス、または読み取り可能な項目がありません。",
+    "gatt.service.count": "{count} 件の特性"
   }
 }

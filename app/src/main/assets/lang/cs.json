@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "včera",
     "device.aircraft.first": "Poprvé za posledních 14 dní.",
     "device.aircraft.open": "Dřívější průlety",
-    "device.aircraft.live": "Teď v seznamu"
+    "device.aircraft.live": "Teď v seznamu",
+    "gatt.connect.button": "Připojit (jen lab.)",
+    "gatt.disconnect.button": "Odpojit",
+    "gatt.confirm.title": "Připojit k tomuto zařízení?",
+    "gatt.confirm.body": "Tím se otevře skutečné Bluetooth spojení a dojde k přenosu. Používejte pouze u vlastního nebo schváleného zařízení. Zařízení si spojení může všimnout.",
+    "gatt.confirm.go": "Připojit",
+    "gatt.confirm.cancel": "Zrušit",
+    "gatt.connecting": "Připojování…",
+    "gatt.failed.no.permission": "Fieldwatch nemá oprávnění Bluetooth connect.",
+    "gatt.failed.not.found": "Zařízení nenalezeno. Bluetooth může být vypnutý.",
+    "gatt.failed.connect": "Zařízení spojení nepřijalo.",
+    "gatt.failed.services": "Připojeno, ale čtení služeb selhalo.",
+    "gatt.failed.timeout": "Žádná odpověď po 15 sekundách.",
+    "gatt.device.info.title": "Informace o zařízení",
+    "gatt.services.title": "Služby",
+    "gatt.no.device.info": "Chybí služba Device Information nebo čitelné pole.",
+    "gatt.service.count": "{count} vlastností"
   }
 }

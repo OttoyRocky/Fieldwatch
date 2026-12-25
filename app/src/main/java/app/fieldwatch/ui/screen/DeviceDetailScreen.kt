@@ -1,5 +1,10 @@
 package app.fieldwatch.ui.screen
 
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -28,6 +33,7 @@ import androidx.compose.material.icons.outlined.Public
 import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.WarningAmber
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import app.fieldwatch.ui.component.FieldwatchActionButton
 import app.fieldwatch.ui.component.FieldwatchSwitch
@@ -40,6 +46,7 @@ import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
@@ -52,9 +59,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.fieldwatch.domain.AddressLink
 import app.fieldwatch.domain.ChannelCompany
@@ -62,6 +71,8 @@ import app.fieldwatch.domain.AlertVoiceWhat
 import app.fieldwatch.domain.CodDecoder
 import app.fieldwatch.domain.FamilyVerdict
 import app.fieldwatch.domain.FrenchRid
+import app.fieldwatch.domain.GattFailure
+import app.fieldwatch.domain.GattResult
 import app.fieldwatch.domain.Geo
 import app.fieldwatch.domain.MacUtil
 import app.fieldwatch.domain.PayloadLocation
@@ -1233,6 +1244,9 @@ fun DeviceDetailScreen(
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
+            if (device.kind == RadioKind.BLE) {
+                LabGattSection(device = device, vm = vm)
+            }
             familyHint?.let { hint ->
                 StickyHeight(device.key to "family") { FamilyCard(hint) }
             }
@@ -1277,6 +1291,120 @@ fun DeviceDetailScreen(
             )
         }
     }
+}
+
+/**
+ * Lab-only BLE GATT connection: connect, read the Device Information / Battery
+ * characteristics, show what was found, disconnect. Transmits, so it always asks
+ * first (see gatt.confirm.body) and the caller must only use it on their own
+ * equipment. One connection at a time; leaving the screen does not auto-disconnect
+ * (the user ends it with Disconnect, or by starting a new one on another device).
+ */
+@Composable
+private fun LabGattSection(device: Sighting, vm: FieldwatchViewModel) {
+    val context = LocalContext.current
+    val result by vm.gattResult.collectAsStateWithLifecycle()
+    var askConfirm by remember { mutableStateOf(false) }
+    val forThisDevice = result?.takeIf { it.deviceKey == device.key }
+
+    val connectPermission = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission(),
+    ) { granted -> if (granted) vm.connectLab(device) }
+
+    fun startConnect() {
+        val needsRuntimePermission = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
+        val granted = !needsRuntimePermission || ContextCompat.checkSelfPermission(
+            context,
+            Manifest.permission.BLUETOOTH_CONNECT,
+        ) == PackageManager.PERMISSION_GRANTED
+        if (granted) {
+            vm.connectLab(device)
+        } else {
+            connectPermission.launch(Manifest.permission.BLUETOOTH_CONNECT)
+        }
+    }
+
+    if (askConfirm) {
+        AlertDialog(
+            onDismissRequest = { askConfirm = false },
+            title = { Text(LanguageText.text("gatt.confirm.title")) },
+            text = { Text(LanguageText.text("gatt.confirm.body")) },
+            confirmButton = {
+                TextButton(onClick = { askConfirm = false; startConnect() }) {
+                    Text(LanguageText.text("gatt.confirm.go"))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { askConfirm = false }) {
+                    Text(LanguageText.text("gatt.confirm.cancel"))
+                }
+            },
+        )
+    }
+
+    if (forThisDevice == null) {
+        FieldwatchActionButton(
+            onClick = { askConfirm = true },
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Icon(Icons.Outlined.Share, null)
+            Spacer(Modifier.padding(4.dp))
+            Text(LanguageText.text("gatt.connect.button"))
+        }
+        return
+    }
+
+    Section(LanguageText.text("gatt.connect.button"))
+    when {
+        forThisDevice.connecting -> Text(
+            LanguageText.text("gatt.connecting"),
+            style = MaterialTheme.typography.bodyMedium,
+        )
+        forThisDevice.failure != null -> Text(
+            gattFailureText(forThisDevice.failure),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.error,
+        )
+        else -> {
+            if (forThisDevice.deviceInfo.isEmpty()) {
+                Text(
+                    LanguageText.text("gatt.no.device.info"),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            } else {
+                Text(LanguageText.text("gatt.device.info.title"), style = MaterialTheme.typography.titleSmall)
+                for (field in forThisDevice.deviceInfo) {
+                    Meta(field.label, field.value)
+                }
+            }
+            if (forThisDevice.services.isNotEmpty()) {
+                Text(LanguageText.text("gatt.services.title"), style = MaterialTheme.typography.titleSmall)
+                for (svc in forThisDevice.services) {
+                    Meta(
+                        svc.name ?: svc.uuid,
+                        LanguageText.text("gatt.service.count", mapOf("count" to svc.characteristics.size.toString())),
+                        mono = svc.name == null,
+                    )
+                }
+            }
+        }
+    }
+    FieldwatchActionButton(
+        onClick = { vm.disconnectLab() },
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Text(LanguageText.text("gatt.disconnect.button"))
+    }
+}
+
+private fun gattFailureText(failure: GattFailure?): String = when (failure) {
+    GattFailure.NO_PERMISSION -> LanguageText.text("gatt.failed.no.permission")
+    GattFailure.NOT_FOUND -> LanguageText.text("gatt.failed.not.found")
+    GattFailure.CONNECT_FAILED -> LanguageText.text("gatt.failed.connect")
+    GattFailure.SERVICES_FAILED -> LanguageText.text("gatt.failed.services")
+    GattFailure.TIMEOUT -> LanguageText.text("gatt.failed.timeout")
+    GattFailure.CANCELLED, null -> LanguageText.text("gatt.failed.connect")
 }
 
 @Composable

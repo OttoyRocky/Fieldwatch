@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "вчера",
     "device.aircraft.first": "Първи път през последните 14 дни.",
     "device.aircraft.open": "По-ранни преминавания",
-    "device.aircraft.live": "Сега в списъка"
+    "device.aircraft.live": "Сега в списъка",
+    "gatt.connect.button": "Свързване (само лаб.)",
+    "gatt.disconnect.button": "Прекъсване",
+    "gatt.confirm.title": "Връзка с това устройство?",
+    "gatt.confirm.body": "Това отваря истинска Bluetooth връзка и предава данни. Използвайте само за ваша собствена или разрешена за тест техника. Устройството може да забележи връзката.",
+    "gatt.confirm.go": "Свържи",
+    "gatt.confirm.cancel": "Отказ",
+    "gatt.connecting": "Свързване…",
+    "gatt.failed.no.permission": "Fieldwatch няма разрешение за Bluetooth connect.",
+    "gatt.failed.not.found": "Устройството не е намерено. Bluetooth може да е изключен.",
+    "gatt.failed.connect": "Устройството отказа връзката.",
+    "gatt.failed.services": "Свързано, но четенето на услугите се провали.",
+    "gatt.failed.timeout": "Няма отговор след 15 секунди.",
+    "gatt.device.info.title": "Информация за устройството",
+    "gatt.services.title": "Услуги",
+    "gatt.no.device.info": "Няма услуга Device Information, или няма четимо поле.",
+    "gatt.service.count": "{count} характеристики"
   }
 }

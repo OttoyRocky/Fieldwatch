@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "í gær",
     "device.aircraft.first": "Í fyrsta sinn síðustu 14 dagana.",
     "device.aircraft.open": "Eldri yfirflug",
-    "device.aircraft.live": "Á listanum núna"
+    "device.aircraft.live": "Á listanum núna",
+    "gatt.connect.button": "Tengjast (aðeins rannsókn)",
+    "gatt.disconnect.button": "Aftengja",
+    "gatt.confirm.title": "Tengjast þessu tæki?",
+    "gatt.confirm.body": "Þetta opnar raunverulega Bluetooth-tengingu og sendir gögn. Notaðu aðeins á eigin eða heimiluðum prófunarbúnaði. Tækið gæti tekið eftir tengingunni.",
+    "gatt.confirm.go": "Tengjast",
+    "gatt.confirm.cancel": "Hætta við",
+    "gatt.connecting": "Tengist…",
+    "gatt.failed.no.permission": "Fieldwatch hefur ekki Bluetooth connect heimild.",
+    "gatt.failed.not.found": "Tækið fannst ekki. Bluetooth gæti verið slökkt.",
+    "gatt.failed.connect": "Tækið samþykkti ekki tenginguna.",
+    "gatt.failed.services": "Tengt, en lestur þjónustu mistókst.",
+    "gatt.failed.timeout": "Ekkert svar eftir 15 sekúndur.",
+    "gatt.device.info.title": "Upplýsingar um tæki",
+    "gatt.services.title": "Þjónustur",
+    "gatt.no.device.info": "Engin Device Information þjónusta, eða læsilegt svið.",
+    "gatt.service.count": "{count} eiginleikar"
   }
 }

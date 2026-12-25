@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "χθες",
     "device.aircraft.first": "Πρώτη φορά τις τελευταίες 14 ημέρες.",
     "device.aircraft.open": "Προηγούμενα περάσματα",
-    "device.aircraft.live": "Τώρα στη λίστα"
+    "device.aircraft.live": "Τώρα στη λίστα",
+    "gatt.connect.button": "Σύνδεση (μόνο εργαστήριο)",
+    "gatt.disconnect.button": "Αποσύνδεση",
+    "gatt.confirm.title": "Σύνδεση με αυτή τη συσκευή;",
+    "gatt.confirm.body": "Αυτό ανοίγει πραγματική σύνδεση Bluetooth και εκπέμπει. Χρησιμοποιήστε μόνο σε δικό σας ή εξουσιοδοτημένο εξοπλισμό. Η συσκευή μπορεί να αντιληφθεί τη σύνδεση.",
+    "gatt.confirm.go": "Σύνδεση",
+    "gatt.confirm.cancel": "Άκυρο",
+    "gatt.connecting": "Σύνδεση…",
+    "gatt.failed.no.permission": "Το Fieldwatch δεν έχει άδεια Bluetooth connect.",
+    "gatt.failed.not.found": "Η συσκευή δεν βρέθηκε. Το Bluetooth μπορεί να είναι απενεργοποιημένο.",
+    "gatt.failed.connect": "Η συσκευή δεν αποδέχθηκε τη σύνδεση.",
+    "gatt.failed.services": "Συνδέθηκε, αλλά η ανάγνωση υπηρεσιών απέτυχε.",
+    "gatt.failed.timeout": "Καμία απόκριση μετά από 15 δευτερόλεπτα.",
+    "gatt.device.info.title": "Πληροφορίες συσκευής",
+    "gatt.services.title": "Υπηρεσίες",
+    "gatt.no.device.info": "Καμία υπηρεσία Device Information, ή αναγνώσιμο πεδίο.",
+    "gatt.service.count": "{count} χαρακτηριστικά"
   }
 }

@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "vakar",
     "device.aircraft.first": "Pirmā reize pēdējās 14 dienās.",
     "device.aircraft.open": "Agrākie pārlidojumi",
-    "device.aircraft.live": "Tagad sarakstā"
+    "device.aircraft.live": "Tagad sarakstā",
+    "gatt.connect.button": "Savienot (tikai lab.)",
+    "gatt.disconnect.button": "Atvienot",
+    "gatt.confirm.title": "Savienoties ar šo ierīci?",
+    "gatt.confirm.body": "Tas atver reālu Bluetooth savienojumu un pārraida datus. Izmantojiet tikai savam vai atļautam testa aprīkojumam. Ierīce var pamanīt savienojumu.",
+    "gatt.confirm.go": "Savienot",
+    "gatt.confirm.cancel": "Atcelt",
+    "gatt.connecting": "Savienojas…",
+    "gatt.failed.no.permission": "Fieldwatch nav Bluetooth connect atļaujas.",
+    "gatt.failed.not.found": "Ierīce nav atrasta. Iespējams, Bluetooth ir izslēgts.",
+    "gatt.failed.connect": "Ierīce nepieņēma savienojumu.",
+    "gatt.failed.services": "Savienots, bet pakalpojumu nolasīšana neizdevās.",
+    "gatt.failed.timeout": "Nav atbildes pēc 15 sekundēm.",
+    "gatt.device.info.title": "Ierīces informācija",
+    "gatt.services.title": "Pakalpojumi",
+    "gatt.no.device.info": "Nav Device Information pakalpojuma vai nolasāma lauka.",
+    "gatt.service.count": "{count} parametri"
   }
 }

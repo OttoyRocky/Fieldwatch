@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "igår",
     "device.aircraft.first": "Första gången de senaste 14 dagarna.",
     "device.aircraft.open": "Tidigare passager",
-    "device.aircraft.live": "På listan nu"
+    "device.aircraft.live": "På listan nu",
+    "gatt.connect.button": "Anslut (endast labb)",
+    "gatt.disconnect.button": "Koppla från",
+    "gatt.confirm.title": "Ansluta till den här enheten?",
+    "gatt.confirm.body": "Detta öppnar en riktig Bluetooth-anslutning och sänder data. Använd bara på egen eller godkänd testutrustning. Enheten kan märka anslutningen.",
+    "gatt.confirm.go": "Anslut",
+    "gatt.confirm.cancel": "Avbryt",
+    "gatt.connecting": "Ansluter…",
+    "gatt.failed.no.permission": "Fieldwatch saknar Bluetooth connect-behörighet.",
+    "gatt.failed.not.found": "Enheten hittades inte. Bluetooth kan vara avstängt.",
+    "gatt.failed.connect": "Enheten accepterade inte anslutningen.",
+    "gatt.failed.services": "Ansluten, men läsning av tjänster misslyckades.",
+    "gatt.failed.timeout": "Inget svar efter 15 sekunder.",
+    "gatt.device.info.title": "Enhetsinformation",
+    "gatt.services.title": "Tjänster",
+    "gatt.no.device.info": "Ingen Device Information-tjänst eller läsbart fält.",
+    "gatt.service.count": "{count} egenskaper"
   }
 }

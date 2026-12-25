@@ -2236,6 +2236,22 @@
     "device.aircraft.yesterday": "dün",
     "device.aircraft.first": "Son 14 günde ilk kez.",
     "device.aircraft.open": "Önceki geçişler",
-    "device.aircraft.live": "Şimdi listede"
+    "device.aircraft.live": "Şimdi listede",
+    "gatt.connect.button": "Bağlan (yalnızca lab.)",
+    "gatt.disconnect.button": "Bağlantıyı kes",
+    "gatt.confirm.title": "Bu cihaza bağlanılsın mı?",
+    "gatt.confirm.body": "Bu, gerçek bir Bluetooth bağlantısı açar ve veri gönderir. Yalnızca kendi ekipmanınızda veya test için yetkili ekipmanda kullanın. Cihaz bağlantıyı fark edebilir.",
+    "gatt.confirm.go": "Bağlan",
+    "gatt.confirm.cancel": "İptal",
+    "gatt.connecting": "Bağlanıyor…",
+    "gatt.failed.no.permission": "Fieldwatch'ın Bluetooth connect izni yok.",
+    "gatt.failed.not.found": "Cihaz bulunamadı. Bluetooth kapalı olabilir.",
+    "gatt.failed.connect": "Cihaz bağlantıyı kabul etmedi.",
+    "gatt.failed.services": "Bağlandı, ancak hizmetleri okuma başarısız oldu.",
+    "gatt.failed.timeout": "15 saniye sonra yanıt yok.",
+    "gatt.device.info.title": "Cihaz bilgisi",
+    "gatt.services.title": "Hizmetler",
+    "gatt.no.device.info": "Device Information hizmeti veya okunabilir alan yok.",
+    "gatt.service.count": "{count} özellik"
   }
 }
