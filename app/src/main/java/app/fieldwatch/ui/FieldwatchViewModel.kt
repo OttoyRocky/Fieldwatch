@@ -149,6 +149,8 @@ import app.fieldwatch.domain.SitDiffPrompt
 import app.fieldwatch.domain.SitPathPlot
 import app.fieldwatch.domain.SitUi
 import app.fieldwatch.radio.RadioPermissions
+import app.fieldwatch.radio.GattReader
+import app.fieldwatch.domain.GattResult
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -1082,13 +1084,13 @@ class FieldwatchViewModel(application: Application) : AndroidViewModel(applicati
 
     // --- Lab GATT connection (Device Detail, BLE only). Explicit, one device at a time,
     // off by default: see GattReader for what it reads and why.
-    private val gattReader by lazy { app.fieldwatch.radio.GattReader(app) }
-    private val _gattResult = MutableStateFlow<app.fieldwatch.domain.GattResult?>(null)
-    val gattResult: StateFlow<app.fieldwatch.domain.GattResult?> = _gattResult.asStateFlow()
+    private val gattReader by lazy { GattReader(app) }
+    private val _gattResult = MutableStateFlow<GattResult?>(null)
+    val gattResult: StateFlow<GattResult?> = _gattResult.asStateFlow()
 
     /** Starts (or restarts) a lab GATT connection to this device's MAC. BLE only. */
     fun connectLab(device: Sighting) {
-        if (device.kind != app.fieldwatch.domain.RadioKind.BLE) return
+        if (device.kind != RadioKind.BLE) return
         gattReader.connect(device.mac, device.key) { result -> _gattResult.value = result }
     }
 
